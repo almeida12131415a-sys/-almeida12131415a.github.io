@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para o Meu Amorzão — Nosso Cantinho</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffe6ec;
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #ff7aa2, #ffb3c6);
+      color: white;
+      position: relative;
+    }
+    h1 {
+      font-size: 2.6rem;
+      margin: 0;
+    }
+    h2 {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 2rem;
+      color: #c2185b;
+    }
+    .section {
+      width: 90%;
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li::before {
+      content: "❤️ ";
+    }
+    /* Efeito de corações subindo */
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      color: red;
+      font-size: 20px;
+      animation: subir 6s linear infinite;
+      opacity: 0.7;
+    }
+    @keyframes subir {
+      from {transform: translateY(0) translateX(0);}
+      to {transform: translateY(-120vh) translateX(40px);}
+    }
+    /* Surpresa escondida */
+    #surpresaTexto {
+      display: none;
+      margin-top: 15px;
+      padding: 15px;
+      background: #ffe4f0;
+      border-radius: 10px;
+      font-size: 1.1rem;
+    }
+    .botao-coracao {
+      background: #ff4f7b;
+      color: white;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+    .botao-coracao:hover {
+      background: #d93a65;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Para o Meu Amorzão — Nosso Cantinho</h1>
+    <p>Feito com todo meu amor para você, Nair (Amorzão) ❤️</p>
+  </header>
+
+  <!-- CARTA ROMÂNTICA -->
+  <section class="section">
+    <h2>Carta Romântica</h2>
+    <p>
+      Meu amor, Nair (Amorzão), você é a melhor parte de mim. Cada dia ao seu lado é um presente, e eu sou muito grato por ter você na minha vida. Tudo em você me encanta: seu sorriso, seu jeitinho, sua voz, sua presença. Obrigado por estar comigo, por dividir sua vida comigo e por fazer eu me sentir o homem mais feliz do mundo. Este site é só um jeitinho simples de mostrar o quanto você significa pra mim. Eu te amo infinito. ❤️
+    </p>
+  </section>
+
+  <!-- GALERIA DE FOTOS -->
+  <section class="section">
+    <h2>Galeria de Fotos Nossas</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/300x300?text=Foto+1" />
+      <img src="https://via.placeholder.com/300x300?text=Foto+2" />
+      <img src="https://via.placeholder.com/300x300?text=Foto+3" />
+      <img src="https://via.placeholder.com/300x300?text=Foto+4" />
+    </div>
+    <p style="text-align:center;margin-top:10px;">(Depois você troca pelas fotos reais de vocês)</p>
+  </section>
+
+  <!-- LINHA DO TEMPO -->
+  <section class="section">
+    <h2>Linha do Tempo do Nosso Amor</h2>
+    <ul>
+      <li>💖 O dia que tudo começou...</li>
+      <li>💖 Nosso primeiro beijo.</li>
+      <li>💖 A primeira foto juntos.</li>
+      <li>💖 Quando percebi que você era o amor da minha vida.</li>
+      <li>💖 Todos os momentos incríveis que ainda virão.</li>
+    </ul>
+  </section>
+
+  <!-- LISTA DE COISAS QUE AMO -->
+  <section class="section">
+    <h2>Coisas que Amo em Você</h2>
+    <ul>
+      <li>Seu sorriso que ilumina tudo.</li>
+      <li>Seu carinho e cuidado.</li>
+      <li>Seu jeito único de falar comigo.</li>
+      <li>Seu cheiro, seu abraço, sua companhia.</li>
+      <li>A forma como me faz querer ser uma pessoa melhor.</li>
+    </ul>
+  </section>
+
+  <!-- MÚSICAS -->
+  <section class="section">
+    <h2>Músicas</h2>
+
+    <h3>Música favorita dela</h3>
+    <iframe width="100%" height="170" src="https://www.youtube.com/embed/VIDEO_ID_AQUI" allowfullscreen></iframe>
+
+    <h3>Música que eu dedico a você</h3>
+    <iframe width="100%" height="170" src="https://www.youtube.com/embed/VIDEO_ID_AQUI" allowfullscreen></iframe>
+
+    <p style="text-align:center;">(Me diga as músicas e eu coloco o link certinho aqui!)</p>
+  </section>
+
+  <!-- SURPRESA ESCONDIDA -->
+  <section class="section">
+    <h2>Uma Surpresa para Você</h2>
+    <button class="botao-coracao" onclick="mostrarSurpresa()">Clique no coração ❤️</button>
+
+    <div id="surpresaTexto">
+      Meu amor... você é e sempre será a melhor parte da minha vida. Obrigado por existir e por ser minha. Eu te amo para sempre. ❤️
+    </div>
+  </section>
+
+  <script>
+    function mostrarSurpresa() {
+      const txt = document.getElementById('surpresaTexto');
+      txt.style.display = txt.style.display === 'block' ? 'none' : 'block';
+    }
+
+    // Criar corações subindo
+    setInterval(() => {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤️';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (20 + Math.random()*20) + 'px';
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 6000);
+    }, 400);
+  </script>
+</body>
+</html>
